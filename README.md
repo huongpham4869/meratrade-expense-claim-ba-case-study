@@ -11,7 +11,7 @@ A Business Analysis case study on an internal system where employees submit expe
 
 ## Overview
 
-- **Organisation:** a distribution company with about 400 employees in Da Nang, Ha Noi and Ho Chi Minh City. Sales staff travel often and claim many expenses.
+- **Organization:** a distribution company with about 400 employees in Da Nang, Ha Noi and Ho Chi Minh City. Sales staff travel often and claim many expenses.
 - **Question:** How can employees see where a claim is, apply the expense policy consistently, avoid paying the same receipt twice, and reduce Finance's manual work?
 - **Output:** case study, elicitation plan, SRS, and a product backlog with user stories, acceptance criteria and a delivery plan.
 
@@ -35,7 +35,7 @@ The proposed system has five objectives ([SRS §2.1.3](docs/03-srs.md)):
 
 This is an independent portfolio project. It is not client work and not part of my employment. I:
 
-- analysed the problem and defined the objectives and the scope of the MVP
+- analyzed the problem and defined the objectives and the scope of the MVP
 - wrote the SRS: requirements, business rules, wireframes, diagrams, data model and the accounting export interface
 - wrote 16 user stories with 74 acceptance criteria in Given / When / Then form
 - mapped each user story one to one to a functional requirement
@@ -93,7 +93,7 @@ All diagrams and wireframes are in [`assets/`](assets): system context, use case
 ## Tools and techniques
 
 - **Tools:** Word, Excel, draw.io for diagrams, and wireframes drawn as SVG that can be imported into Figma
-- **Techniques:** SRS writing (shall statements with IDs and MoSCoW priorities), business rules, use case specifications, As-Is / To-Be flow, gap analysis, build-or-buy options analysis, state and data modelling, user stories with Given / When / Then criteria, elicitation planning and open-question tracking
+- **Techniques:** SRS writing (shall statements with IDs and MoSCoW priorities), business rules, use case specifications, As-Is / To-Be flow, gap analysis, build-or-buy options analysis, state and data modeling, user stories with Given / When / Then criteria, elicitation planning and open-question tracking
 
 ## Repository structure
 

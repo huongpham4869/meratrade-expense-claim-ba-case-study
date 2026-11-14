@@ -2,7 +2,21 @@
 
 **Business Analyst · Independent Portfolio Project**
 
+[README](../README.md) · [Elicitation Plan →](02-elicitation-plan.md)
+
 ---
+
+**Contents**
+
+- [1. Project overview](#1-project-overview)
+- [2. Problem and objectives](#2-problem-and-objectives)
+- [3. Current process and pain points](#3-current-process-and-pain-points)
+- [4. Gaps and proposed process](#4-gaps-and-proposed-process)
+- [5. Solution options and key decisions](#5-solution-options-and-key-decisions)
+- [6. Requirements and how they are checked](#6-requirements-and-how-they-are-checked)
+- [7. Scope, assumptions and limitations](#7-scope-assumptions-and-limitations)
+- [8. Expected outcomes and how to measure them](#8-expected-outcomes-and-how-to-measure-them)
+- [Detailed documents](#detailed-documents)
 
 ## 1. Project overview
 
@@ -22,7 +36,7 @@ Each employee has one system role. Line Manager is not a system role: it comes f
 
 **My role (BA)**
 
-- Analysed the problem and defined the objectives and the scope of the **MVP** (minimum viable product).
+- Analyzed the problem and defined the objectives and the scope of the **MVP** (minimum viable product).
 - Wrote the SRS: requirements, business rules, wireframes, diagrams and data.
 - Wrote a backlog of 16 user stories with acceptance criteria.
 - Wrote acceptance criteria that can be turned into UAT test cases.
@@ -140,7 +154,7 @@ I have no cost data, so the comparison is qualitative only.
   - The employee only sees that a match exists, not the other person's claim.
   - Finance decides on each flagged line before verifying the claim.
 - **Trade-off:** One more step for the employee, and the system will sometimes warn by mistake.
-- **To confirm:** Which details are enough to recognise the same invoice.
+- **To confirm:** Which details are enough to recognize the same invoice.
 
 **c) Use a CSV file because the import template is unknown**
 
@@ -191,7 +205,6 @@ This table lists six high-risk flows and the business rule that controls each.
 | The import result is unknown | BR-11, FR-10 | No re-export, return or payment until Finance records the result. |
 | A claim is exported twice | BR-11 | A claim cannot be in two batches that are awaiting results. Simultaneous actions need an extra technical check. |
 | Confirming the import result for one's own claim | BR-05, FR-10 | A claimant cannot record the import result, even if someone else exported the file. The System Administrator has no Finance permissions. Requests sent outside the screens need an extra technical check. |
-
 
 ---
 
