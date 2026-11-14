@@ -5,7 +5,7 @@
 A Business Analysis case study on an internal system where employees submit expense claims, managers approve them, and Finance reviews, exports and records payment. It covers the whole path from a claim being created to a payment being recorded.
 
 > [!NOTE]
-> MeraTrade Distribution is a fictional company and all people and data are invented. I have not interviewed any stakeholder, built the system or run any test. The documents are complete for portfolio purposes but have **not** been approved as a business baseline. Where a decision was needed to finish the case study, it is marked as a BA recommendation.
+> I have not interviewed any stakeholder, built the system or run any test. The documents are complete for portfolio purposes but have **not** been approved as a business baseline. Where a decision was needed to finish the case study, it is marked as a BA recommendation.
 
 **Short on time?** Read the [Case Study](docs/01-case-study.md) (about 9 pages), then look at the [wireframes](#screens-and-diagrams) and the [SRS](docs/03-srs.md).
 
