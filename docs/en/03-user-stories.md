@@ -173,23 +173,23 @@ The three sprints follow the dependencies: functions that others depend on come 
 
 ## 5. Management in Jira
 
-The backlog is managed in a Scrum project in Jira, with the epics, user stories, story points, and 3 sprints described in sections 2 and 3. The Jira project is in Vietnamese.
+The backlog is managed in a Scrum project in Jira, with the epics, user stories, story points, and 3 sprints described in sections 2 and 3, plus a Sprint 0 for the BA analysis work. The Jira project is in Vietnamese.
 
 ### 5.1 Product Backlog
 
-Sprint 1 contains 5 user stories and 6 BA analysis tasks. Sprints 2 and 3 contain the remaining user stories.
+Sprint 0 contains the 6 BA analysis tasks and is in progress. Sprints 1, 2, and 3 contain the 11 user stories and have not started.
 
-![Product backlog in Jira with 3 sprints, epics, statuses, and story points](../../assets/common/jira-backlog.png)
+![Product backlog in Jira with Sprint 0 and 3 development sprints, epics, statuses, and story points](../../assets/common/jira-backlog.png)
 
-*Figure 1. Product backlog in Jira, divided into 3 sprints.*
+*Figure 1. Product backlog in Jira, divided into sprints.*
 
-### 5.2 Sprint 1 Board
+### 5.2 Sprint 0 Board
 
-The analysis, SRS, wireframes, and test cases are done. Two tasks remain: settling the points to confirm and the walkthrough with users. The user stories are developed only after these two tasks are done.
+The analysis, SRS, wireframes, and test cases are done. The user stories are developed only after the two remaining tasks are done.
 
-![Sprint 1 board in Jira with the columns To Do, In Progress, and Done](../../assets/common/jira-board-sprint-1.png)
+![Sprint 0 board in Jira with the columns To Do, In Progress, and Done](../../assets/common/jira-board-sprint-0.png)
 
-*Figure 2. Sprint 1 board in Jira.*
+*Figure 2. Sprint 0 board in Jira.*
 
 ### 5.3 User Story Details
 

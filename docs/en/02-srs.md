@@ -204,7 +204,7 @@ When a claim is in Finance Verified, the system also tracks its export status: w
 
 ![Logical ERD](../../assets/common/erd.png)
 
-*Figure 4. Logical ERD. Line manager ID points back to the Employee table. Policy Setting stores the Level 2 threshold and the submission deadline. To keep the diagram simple, the table that stores the history of setting changes (FR-13) is not shown.*
+*Figure 4. Logical ERD*
 
 ### 5.2 Data Dictionary
 

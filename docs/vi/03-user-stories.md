@@ -173,23 +173,23 @@ Ba sprint được xếp theo thứ tự phụ thuộc: chức năng nào cần 
 
 ## 5. Quản lý trên Jira
 
-Backlog được quản lý trên một project Jira theo Scrum, gồm epic, user story, story point và 3 sprint như mục 2 và mục 3.
+Backlog được quản lý trên một project Jira theo Scrum, gồm epic, user story, story point và 3 sprint như mục 2 và mục 3, cùng Sprint 0 cho phần phân tích của BA.
 
 ### 5.1 Product backlog
 
-Sprint 1 gồm 5 user story và 6 task phân tích của BA. Sprint 2 và Sprint 3 là các user story còn lại.
+Sprint 0 gồm 6 task phân tích của BA và đang chạy. Sprint 1, Sprint 2 và Sprint 3 gồm 11 user story, chưa bắt đầu.
 
-![Product backlog trên Jira với 3 sprint, epic, trạng thái và story point](../../assets/common/jira-backlog.png)
+![Product backlog trên Jira với Sprint 0 và 3 sprint phát triển, epic, trạng thái và story point](../../assets/common/jira-backlog.png)
 
-*Hình 1. Product backlog trên Jira, chia theo 3 sprint.*
+*Hình 1. Product backlog trên Jira, chia theo sprint.*
 
-### 5.2 Board Sprint 1
+### 5.2 Board Sprint 0
 
-Phần phân tích, SRS, wireframe và test case đã xong. Còn hai task: chốt các điểm cần xác nhận và walkthrough với người dùng. User story chỉ được phát triển sau khi hai task này xong.
+Phần phân tích, SRS, wireframe và test case đã xong. User story chỉ được phát triển sau khi hai task còn lại xong.
 
-![Board Sprint 1 trên Jira với ba cột To Do, In Progress, Done](../../assets/common/jira-board-sprint-1.png)
+![Board Sprint 0 trên Jira với ba cột To Do, In Progress, Done](../../assets/common/jira-board-sprint-0.png)
 
-*Hình 2. Board Sprint 1 trên Jira.*
+*Hình 2. Board Sprint 0 trên Jira.*
 
 ### 5.3 Chi tiết một user story
 

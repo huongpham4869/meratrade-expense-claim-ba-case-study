@@ -202,9 +202,9 @@ Khi claim ở **Finance Verified**, hệ thống theo dõi thêm **export status
 
 ### 5.1 ERD
 
-![Logical ERD. Line manager ID trỏ về chính bảng Employee. Policy Setting lưu ngưỡng Level 2 và hạn nộp.](../../assets/common/erd.png)
+![Logical ERD](../../assets/common/erd.png)
 
-*Hình 4. Logical ERD. Line manager ID trỏ về chính bảng Employee. Policy Setting lưu ngưỡng Level 2 và hạn nộp. Để gọn, sơ đồ không vẽ bảng lưu lịch sử thay đổi thiết lập (FR-13).*
+*Hình 4. Logical ERD*
 
 ### 5.2 Data dictionary
 
