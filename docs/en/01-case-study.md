@@ -8,7 +8,7 @@ This case study moves the reimbursement of business travel expenses from Excel, 
 | **Work done** | Analyzed the current process and its users, designed the new process, wrote the requirements, drew wireframes, and designed the test cases and KPI measurement. |
 | **Results** | 8 business rules, 13 functional requirements, 11 user stories with 39 acceptance criteria, 5 wireframes, and 18 test cases. Each functional requirement can be traced from a business goal to its test cases. |
 | **Business Analyst** | Pham Huong |
-| **Period** | July 2026 to September 2026 |
+| **Period** | August 2026 to October 2026 |
 | **Company** | MeraTrade Distribution, a consumer goods distributor with about 400 employees |
 | **Product** | Internal web system, used on a computer |
 | **Method** | Agile: the requirements are written as user stories and planned in 3 sprints |

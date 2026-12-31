@@ -8,7 +8,7 @@
 | **Việc đã làm** | Phân tích quy trình hiện tại và người dùng, thiết kế quy trình mới, viết requirement, vẽ wireframe, thiết kế test case và cách đo KPI. |
 | **Kết quả** | 8 business rule, 13 functional requirement, 11 user story với 39 acceptance criteria, 5 wireframe và 18 test case. Mỗi functional requirement nối được từ mục tiêu đến test case. |
 | **Business Analyst** | Pham Huong |
-| **Thời gian** | Tháng 7/2026 đến tháng 9/2026 |
+| **Thời gian** | Tháng 8/2026 đến tháng 10/2026 |
 | **Doanh nghiệp** | MeraTrade Distribution, phân phối hàng tiêu dùng, khoảng 400 nhân viên |
 | **Sản phẩm** | Hệ thống web nội bộ, dùng trên máy tính |
 | **Phương pháp** | Agile: requirement viết thành user story, chia 3 sprint |

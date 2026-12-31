@@ -5,7 +5,7 @@ What users need to do, and the conditions each function must meet to be accepted
 |  |  |
 | --- | --- |
 | **Business Analyst** | Pham Huong |
-| **Version** | 1.0, 30/09/2026 |
+| **Version** | 1.0, 30/10/2026 |
 | **Product** | Expense Claim & Approval System, an internal web system of MeraTrade Distribution |
 | **Content** | 4 epics, 11 user stories, 39 acceptance criteria, a plan for 3 sprints |
 | **Tool** | Jira |

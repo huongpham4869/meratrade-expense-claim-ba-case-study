@@ -5,7 +5,7 @@ Hệ thống phải làm gì và theo quy tắc nào.
 |  |  |
 | --- | --- |
 | **Business Analyst** | Pham Huong |
-| **Phiên bản** | 1.0, ngày 30/09/2026 |
+| **Phiên bản** | 1.0, ngày 30/10/2026 |
 | **Sản phẩm** | Hệ thống web nội bộ của MeraTrade Distribution, dùng trên máy tính |
 | **Người đọc** | Đội phát triển, QA, Finance Manager |
 | **Nội dung** | 8 business rule, 13 functional requirement, 6 non-functional requirement |

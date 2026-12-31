@@ -5,7 +5,7 @@ Người dùng cần làm được gì, và mỗi chức năng phải đạt đi
 |  |  |
 | --- | --- |
 | **Business Analyst** | Pham Huong |
-| **Phiên bản** | 1.0, ngày 30/09/2026 |
+| **Phiên bản** | 1.0, ngày 30/10/2026 |
 | **Sản phẩm** | Expense Claim & Approval System, hệ thống web nội bộ của MeraTrade Distribution |
 | **Nội dung** | 4 epic, 11 user story, 39 acceptance criteria, kế hoạch 3 sprint |
 | **Công cụ** | Jira |

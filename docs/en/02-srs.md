@@ -5,7 +5,7 @@ What the system must do, and which rules it follows.
 |  |  |
 | --- | --- |
 | **Business Analyst** | Pham Huong |
-| **Version** | 1.0, 30/09/2026 |
+| **Version** | 1.0, 30/10/2026 |
 | **Product** | Internal web system of MeraTrade Distribution, used on a computer |
 | **Readers** | Development team, QA, Finance Manager |
 | **Content** | 8 business rules, 13 functional requirements, 6 non-functional requirements |
