@@ -45,7 +45,7 @@ The backlog has 11 user stories in 4 epics, 50 story points in total.
 
 ## 3. Sprint Plan
 
-The three sprints follow the dependencies: functions that others depend on come first. The plan assumes that the system is built. If the company chooses to configure an existing product, the priority order stays the same and the work becomes configuration.
+The three sprints follow the dependencies: functions that others depend on come first.
 
 | Sprint | Goal | User stories | Story points | Why in this sprint |
 | --- | --- | --- | --- | --- |

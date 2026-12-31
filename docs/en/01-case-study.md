@@ -6,7 +6,7 @@ This case study moves the reimbursement of business travel expenses from Excel, 
 | --- | --- |
 | **Problem** | Sales staff pay travel expenses themselves, then claim the money back through Excel, email, and paper receipts. Reimbursement is slow, it is hard to see where a claim is, and one expense can be paid twice. |
 | **Work done** | Analyzed the current process and its users, designed the new process, wrote the requirements, drew wireframes, and designed the test cases and KPI measurement. |
-| **Results** | 8 business rules, 13 functional requirements, 11 user stories with 39 acceptance criteria, 5 wireframes, and 17 test cases. Each functional requirement can be traced from a business goal to its test cases. |
+| **Results** | 8 business rules, 13 functional requirements, 11 user stories with 39 acceptance criteria, 5 wireframes, and 18 test cases. Each functional requirement can be traced from a business goal to its test cases. |
 | **Business Analyst** | Pham Huong |
 | **Period** | July 2026 to September 2026 |
 | **Company** | MeraTrade Distribution, a consumer goods distributor with about 400 employees |
@@ -37,7 +37,7 @@ The project proposes a web system that manages a claim from submission to the re
 | **Process** | As-Is, To-Be, use cases, claim lifecycle, ERD | draw.io | [Section 3](#3-process); SRS sections [2](02-srs.md#2-system-overview), [4](02-srs.md#4-functional-requirements), [5](02-srs.md#5-data-and-external-systems) |
 | **Requirements** | 8 business rules, 13 FRs, 6 NFRs, 11 user stories | Word, Jira | SRS sections [3](02-srs.md#3-business-rules), [4](02-srs.md#4-functional-requirements), [7](02-srs.md#7-non-functional-requirements); [document 03](03-user-stories.md) |
 | **Design** | 5 wireframes | Figma | [Section 5.2](#52-two-key-screens); [SRS section 6](02-srs.md#6-user-interface-requirements) |
-| **Validation** | RTM, 17 UAT test cases | Word, Excel | [SRS Appendix A](02-srs.md#appendix-a-requirements-traceability-matrix-rtm); [document 04](04-uat-test-cases.md) |
+| **Validation** | RTM, 18 UAT test cases | Word, Excel | [SRS Appendix A](02-srs.md#appendix-a-requirements-traceability-matrix-rtm); [document 04](04-uat-test-cases.md) |
 
 ### 1.3 Source of Requirements
 
@@ -162,7 +162,7 @@ An approved claim has not necessarily been accepted by accounting, because the i
 | **01 Case Study** | Why is the change needed, and which option fits? | Problem, process, solution, KPIs (this document) |
 | [**02 SRS**](02-srs.md) | What must the system do? | 8 business rules, 13 functional requirements, 6 non-functional requirements, ERD, 5 wireframes, RTM |
 | [**03 User Stories and Acceptance Criteria**](03-user-stories.md) | What do users need, and when is it accepted? | 4 epics, 11 user stories with 39 acceptance criteria, a plan for 3 sprints, Jira screenshots |
-| [**04 UAT Test Cases**](04-uat-test-cases.md) | How do we know the system works correctly? | 17 test cases, test data, UAT plan |
+| [**04 UAT Test Cases**](04-uat-test-cases.md) | How do we know the system works correctly? | 18 test cases, test data, UAT plan |
 | [**Diagram source**](../../assets/en/diagrams.drawio) | Where can the diagrams be edited? | 5 draw.io diagrams |
 
 ### 5.2 Two Key Screens

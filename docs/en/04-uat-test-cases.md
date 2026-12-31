@@ -7,7 +7,7 @@ Excel version: [04-uat-test-cases.xlsx](04-uat-test-cases.xlsx). Testers record 
 | Item | Details |
 | --- | --- |
 | **Objective** | Users confirm that the system works as specified in the [SRS](02-srs.md). |
-| **Scope** | 11 user stories with [39 acceptance criteria](03-user-stories.md), checked by 17 test cases. [SRS Appendix A](02-srs.md#appendix-a-requirements-traceability-matrix-rtm) traces each requirement to its test cases. |
+| **Scope** | 11 user stories with [39 acceptance criteria](03-user-stories.md), checked by 18 test cases. [SRS Appendix A](02-srs.md#appendix-a-requirements-traceability-matrix-rtm) traces each requirement to its test cases. |
 | **Timing** | After the technical test by IT/QA and before go-live. |
 | **Testers** | Employees, approvers, Finance Officers, and the System Administrator. The BA prepares the data and records the results. |
 | **Entry criteria** | The requirements are approved. The test environment, the test data, and the real import template of the accounting software are available. |
@@ -22,9 +22,9 @@ UAT has not been run.
 
 | Priority | Not run | Pass | Fail | Blocked | Total |
 | --- | --- | --- | --- | --- | --- |
-| High | 13 | 0 | 0 | 0 | 13 |
+| High | 14 | 0 | 0 | 0 | 14 |
 | Medium | 4 | 0 | 0 | 0 | 4 |
-| **Total** | 17 | 0 | 0 | 0 | 17 |
+| **Total** | 18 | 0 | 0 | 0 | 18 |
 
 ## 3. Test Case List
 
@@ -47,6 +47,7 @@ UAT has not been run.
 | [TC-15](#tc-15) | Finance Officer submits a claim | High | Not run |
 | [TC-16](#tc-16) | Claim tracking and access rights | High | Not run |
 | [TC-17](#tc-17) | Change of the approval threshold | Medium | Not run |
+| [TC-18](#tc-18) | Finance Officer opens a claim they approved | High | Not run |
 
 ## 4. Test Case Details
 
@@ -220,6 +221,16 @@ UAT has not been run.
 
 [↑ Back to the list](#3-test-case-list)
 
+### TC-18
+
+**Finance Officer opens a claim they approved** · High
+
+| Preconditions | Steps | Expected results |
+| --- | --- | --- |
+| Hoa is Nam’s line manager. The taxi ride is below the receipt threshold. | 1. Nam submits a taxi claim of 150,000 VND.<br>2. Hoa approves the claim.<br>3. Hoa opens the claim in the Finance list.<br>4. Khánh opens the claim and selects Verify. | • Step 1: the claim goes to Hoa.<br>• Step 2: the claim moves to Finance Review.<br>• Step 3: Hoa does not have the Verify, Return, and Reject buttons.<br>• Step 4: the claim moves to Finance Verified. |
+
+[↑ Back to the list](#3-test-case-list)
+
 ## 5. Test Data
 
 ### 5.1 Expense Categories
@@ -247,9 +258,10 @@ UAT has not been run.
 | An | Employee | Bình | TC-01, TC-02, TC-03, TC-04, TC-05, TC-06, TC-07, TC-08, TC-09, TC-16 |
 | Minh | Employee | Bình | TC-06, TC-16, TC-17 |
 | Lan | Employee | None, assigned in TC-10 | TC-10 |
+| Nam | Employee | Hoa | TC-18 |
 | Bình | Line Manager (Level 1) | Dũng | TC-01, TC-02, TC-03, TC-05, TC-06, TC-07, TC-08, TC-09 |
 | Châu | Finance Manager (Level 2) | Dũng | TC-03, TC-08, TC-14, TC-15 |
-| Hoa | Finance Officer | Châu | TC-01, TC-06, TC-07, TC-11, TC-12, TC-13, TC-15 |
-| Khánh | Finance Officer | Châu | TC-15 |
+| Hoa | Finance Officer | Châu | TC-01, TC-06, TC-07, TC-11, TC-12, TC-13, TC-15, TC-18 |
+| Khánh | Finance Officer | Châu | TC-15, TC-18 |
 | Dũng | General Director | – | TC-14 |
 | System Administrator | System Administrator | – | TC-10, TC-17 |

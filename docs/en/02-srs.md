@@ -370,7 +370,7 @@ Each functional requirement is linked to its business requirement (BRQ), busines
 | BRQ-02 | FR-04 | Assign approvers | BR-03, BR-04 | US-03 | Claim form, Approvals | TC-01, TC-02, TC-03, TC-10, TC-14, TC-17 |
 | BRQ-02 | FR-05 | Approve, return, reject | BR-04, BR-05 | US-04 | Approvals | TC-01, TC-02, TC-03, TC-05, TC-06, TC-08, TC-14 |
 | BRQ-01 | FR-06 | Withdraw, edit, resubmit, cancel | BR-05 | US-05 | My Claims, Claim form | TC-08, TC-09 |
-| BRQ-03 | FR-07 | Finance review | BR-04, BR-05, BR-06 | US-07 | Finance review | TC-01, TC-06, TC-07, TC-15 |
+| BRQ-03 | FR-07 | Finance review | BR-04, BR-05, BR-06 | US-07 | Finance review | TC-01, TC-06, TC-07, TC-15, TC-18 |
 | BRQ-04 | FR-08 | Export the CSV file | BR-07 | US-08 | Export & payment | TC-01, TC-11, TC-12 |
 | BRQ-03, BRQ-04 | FR-09 | Record the import result | BR-07 | US-08 | Export & payment | TC-01, TC-12 |
 | BRQ-03 | FR-10 | Record the payment | BR-04, BR-08 | US-09 | Export & payment | TC-01, TC-12, TC-13, TC-15 |

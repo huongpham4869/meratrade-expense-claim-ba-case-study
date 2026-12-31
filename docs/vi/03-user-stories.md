@@ -45,7 +45,7 @@ Backlog có 11 user story, chia thành 4 epic theo nhóm chức năng, tổng c�
 
 ## 3. Kế hoạch sprint
 
-Ba sprint được xếp theo thứ tự phụ thuộc: chức năng nào cần có trước thì làm trước. Kế hoạch này tính cho phương án tự xây. Nếu công ty chọn cấu hình sản phẩm có sẵn, thứ tự ưu tiên giữ nguyên, còn phần việc chuyển thành cấu hình.
+Ba sprint được xếp theo thứ tự phụ thuộc: chức năng nào cần có trước thì làm trước.
 
 | Sprint | Mục tiêu | User story | Story point | Vì sao xếp ở đây |
 | --- | --- | --- | --- | --- |

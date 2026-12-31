@@ -6,7 +6,7 @@
 | --- | --- |
 | **Bài toán** | Nhân viên kinh doanh tự trả chi phí công tác, rồi xin hoàn lại qua Excel, email và chứng từ giấy. Hoàn tiền chậm, khó biết claim đang ở đâu, một khoản chi có thể bị trả hai lần. |
 | **Việc đã làm** | Phân tích quy trình hiện tại và người dùng, thiết kế quy trình mới, viết requirement, vẽ wireframe, thiết kế test case và cách đo KPI. |
-| **Kết quả** | 8 business rule, 13 functional requirement, 11 user story với 39 acceptance criteria, 5 wireframe và 17 test case. Mỗi functional requirement nối được từ mục tiêu đến test case. |
+| **Kết quả** | 8 business rule, 13 functional requirement, 11 user story với 39 acceptance criteria, 5 wireframe và 18 test case. Mỗi functional requirement nối được từ mục tiêu đến test case. |
 | **Business Analyst** | Pham Huong |
 | **Thời gian** | Tháng 7/2026 đến tháng 9/2026 |
 | **Doanh nghiệp** | MeraTrade Distribution, phân phối hàng tiêu dùng, khoảng 400 nhân viên |
@@ -37,7 +37,7 @@ Dự án đề xuất một hệ thống web quản lý claim từ lúc nộp đ
 | **Process** | As-Is, To-Be, use case, vòng đời claim, ERD | draw.io | [Mục 3](#3-quy-trình); SRS mục [2](02-srs.md#2-tổng-quan-hệ-thống), [4](02-srs.md#4-functional-requirement), [5](02-srs.md#5-dữ-liệu-và-hệ-thống-ngoài) |
 | **Requirement** | 8 business rule, 13 FR, 6 NFR, 11 user story | Word, Jira | SRS mục [3](02-srs.md#3-business-rule), [4](02-srs.md#4-functional-requirement), [7](02-srs.md#7-non-functional-requirement); [file 03](03-user-stories.md) |
 | **Design** | 5 wireframe | Figma | [Mục 5.2](#52-hai-màn-hình-tiêu-biểu); [SRS mục 6](02-srs.md#6-yêu-cầu-giao-diện-người-dùng) |
-| **Validation** | RTM, 17 test case cho UAT | Word, Excel | [SRS Phụ lục A](02-srs.md#phụ-lục-a-requirement-traceability-matrix-rtm); [file 04 UAT](04-uat-test-cases.md) |
+| **Validation** | RTM, 18 test case cho UAT | Word, Excel | [SRS Phụ lục A](02-srs.md#phụ-lục-a-requirement-traceability-matrix-rtm); [file 04 UAT](04-uat-test-cases.md) |
 
 ### 1.3 Nguồn requirement
 
@@ -162,7 +162,7 @@ Claim được duyệt xong chưa chắc kế toán đã nhận, vì file import
 | **01 Case Study** | Vì sao cần làm, và chọn cách nào? | Vấn đề, quy trình, giải pháp, KPI (tài liệu này) |
 | [**02 SRS**](02-srs.md) | Hệ thống phải làm gì? | 8 business rule, 13 functional requirement, 6 non-functional requirement, ERD, 5 wireframe, RTM |
 | [**03 User Story và Acceptance Criteria**](03-user-stories.md) | Người dùng cần gì, và khi nào thì đạt? | 4 epic, 11 user story với 39 acceptance criteria, kế hoạch 3 sprint, ảnh Jira |
-| [**04 UAT**](04-uat-test-cases.md) | Làm sao biết hệ thống làm đúng? | 17 test case, dữ liệu test, kế hoạch UAT |
+| [**04 UAT**](04-uat-test-cases.md) | Làm sao biết hệ thống làm đúng? | 18 test case, dữ liệu test, kế hoạch UAT |
 | [**File nguồn sơ đồ**](../../assets/vi/diagrams.drawio) | Sửa hình ở đâu? | 5 sơ đồ draw.io |
 
 ### 5.2 Hai màn hình tiêu biểu

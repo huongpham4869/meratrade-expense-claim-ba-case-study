@@ -7,7 +7,7 @@ Bản Excel: [04-uat-test-cases.xlsx](04-uat-test-cases.xlsx). Người test ghi
 | Mục | Nội dung |
 | --- | --- |
 | **Mục tiêu** | Người dùng xác nhận hệ thống chạy đúng requirement trong [SRS](02-srs.md). |
-| **Phạm vi** | 11 user story với [39 acceptance criteria](03-user-stories.md), kiểm tra bằng 17 test case. Truy vết từ requirement đến test case xem ở [SRS Phụ lục A](02-srs.md#phụ-lục-a-requirement-traceability-matrix-rtm). |
+| **Phạm vi** | 11 user story với [39 acceptance criteria](03-user-stories.md), kiểm tra bằng 18 test case. Truy vết từ requirement đến test case xem ở [SRS Phụ lục A](02-srs.md#phụ-lục-a-requirement-traceability-matrix-rtm). |
 | **Thời điểm** | Sau technical test của IT/QA, trước go-live. |
 | **Người chạy** | Nhân viên, người duyệt, Finance Officer và System Administrator. BA chuẩn bị dữ liệu và ghi kết quả. |
 | **Điều kiện bắt đầu** | Requirement đã được duyệt. Có môi trường test, dữ liệu test và mẫu import thật của phần mềm kế toán. |
@@ -22,9 +22,9 @@ UAT chưa chạy.
 
 | Ưu tiên | Not run | Pass | Fail | Blocked | Tổng |
 | --- | --- | --- | --- | --- | --- |
-| High | 13 | 0 | 0 | 0 | 13 |
+| High | 14 | 0 | 0 | 0 | 14 |
 | Medium | 4 | 0 | 0 | 0 | 4 |
-| **Tổng** | 17 | 0 | 0 | 0 | 17 |
+| **Tổng** | 18 | 0 | 0 | 0 | 18 |
 
 ## 3. Danh sách test case
 
@@ -47,6 +47,7 @@ UAT chưa chạy.
 | [TC-15](#tc-15) | Finance Officer nộp claim của mình | High | Not run |
 | [TC-16](#tc-16) | Theo dõi claim và quyền xem | High | Not run |
 | [TC-17](#tc-17) | Đổi ngưỡng duyệt | Medium | Not run |
+| [TC-18](#tc-18) | Finance Officer mở claim mình đã duyệt | High | Not run |
 
 ## 4. Chi tiết test case
 
@@ -220,6 +221,16 @@ UAT chưa chạy.
 
 [↑ Về danh sách](#3-danh-sách-test-case)
 
+### TC-18
+
+**Finance Officer mở claim mình đã duyệt** · High
+
+| Điều kiện trước | Các bước | Kết quả mong đợi |
+| --- | --- | --- |
+| Hoa là line manager của Nam. Taxi không vượt ngưỡng chứng từ. | 1. Nam nộp claim taxi 150.000 VND.<br>2. Hoa duyệt claim.<br>3. Hoa mở claim trong danh sách Finance.<br>4. Khánh mở claim và chọn Verify. | • Bước 1: claim đến Hoa.<br>• Bước 2: claim sang Finance Review.<br>• Bước 3: Hoa không có nút Verify, Return và Reject.<br>• Bước 4: claim sang Finance Verified. |
+
+[↑ Về danh sách](#3-danh-sách-test-case)
+
 ## 5. Dữ liệu test
 
 ### 5.1 Loại chi phí
@@ -247,9 +258,10 @@ UAT chưa chạy.
 | An | Employee | Bình | TC-01, TC-02, TC-03, TC-04, TC-05, TC-06, TC-07, TC-08, TC-09, TC-16 |
 | Minh | Employee | Bình | TC-06, TC-16, TC-17 |
 | Lan | Employee | Chưa có, sẽ gán ở TC-10 | TC-10 |
+| Nam | Employee | Hoa | TC-18 |
 | Bình | Line Manager (Level 1) | Dũng | TC-01, TC-02, TC-03, TC-05, TC-06, TC-07, TC-08, TC-09 |
 | Châu | Finance Manager (Level 2) | Dũng | TC-03, TC-08, TC-14, TC-15 |
-| Hoa | Finance Officer | Châu | TC-01, TC-06, TC-07, TC-11, TC-12, TC-13, TC-15 |
-| Khánh | Finance Officer | Châu | TC-15 |
+| Hoa | Finance Officer | Châu | TC-01, TC-06, TC-07, TC-11, TC-12, TC-13, TC-15, TC-18 |
+| Khánh | Finance Officer | Châu | TC-15, TC-18 |
 | Dũng | Tổng Giám đốc | – | TC-14 |
 | System Administrator | System Administrator | – | TC-10, TC-17 |

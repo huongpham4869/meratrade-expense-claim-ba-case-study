@@ -65,7 +65,7 @@ The project covers business analysis and solution specification. System developm
 |---|---|
 | Business analysis and requirements specification | Documented; 9 points to be confirmed by stakeholders |
 | Product backlog | 11 user stories in Jira, planned in 3 sprints; not yet developed |
-| UAT | 17 test cases designed, not yet executed |
+| UAT | 18 test cases designed, not yet executed |
 | System development | Not started |
 
 ## 7. Tools
@@ -86,7 +86,7 @@ The project covers business analysis and solution specification. System developm
 | [**01 – Case Study**](docs/en/01-case-study.md) | Context, problem statement, stakeholders, personas, As-Is and To-Be processes, solution options, risks, KPIs, and lessons learned |
 | [**02 – Software Requirements Specification (SRS)**](docs/en/02-srs.md) | Business requirements, use cases, business rules, functional and non-functional requirements, claim lifecycle, ERD, data dictionary, wireframes, RTM, and points to confirm |
 | [**03 – User Stories and Acceptance Criteria**](docs/en/03-user-stories.md) | Product backlog, sprint plan, 11 user stories with Given/When/Then acceptance criteria, and Jira screenshots |
-| [**04 – UAT Test Cases**](docs/en/04-uat-test-cases.md) ([Excel version](docs/en/04-uat-test-cases.xlsx)) | UAT plan, 17 test cases with preconditions, steps, and expected results, and test data |
+| [**04 – UAT Test Cases**](docs/en/04-uat-test-cases.md) ([Excel version](docs/en/04-uat-test-cases.xlsx)) | UAT plan, 18 test cases with preconditions, steps, and expected results, and test data |
 
 ### Output by Step
 
@@ -96,7 +96,7 @@ The project covers business analysis and solution specification. System developm
 | **Analysis** | 8 stakeholder groups, 3 personas, comparison of 3 solution options | [Case Study 2.2](docs/en/01-case-study.md#22-stakeholders), [2.3](docs/en/01-case-study.md#23-personas-and-pain-points), [4.1](docs/en/01-case-study.md#41-options) |
 | **Requirements** | 5 business requirements, 8 business rules, 13 functional requirements, 6 non-functional requirements, 11 user stories with 39 acceptance criteria | [SRS 2.1](docs/en/02-srs.md#21-background-goals-and-business-requirements), [3](docs/en/02-srs.md#3-business-rules), [4](docs/en/02-srs.md#4-functional-requirements), [7](docs/en/02-srs.md#7-non-functional-requirements) · [03](docs/en/03-user-stories.md) |
 | **Solution Design** | To-Be process, use cases, claim lifecycle, ERD, 5 wireframes, CSV file structure | [SRS 2.2](docs/en/02-srs.md#22-to-be-process), [2.3](docs/en/02-srs.md#23-use-cases), [4.2](docs/en/02-srs.md#42-claim-lifecycle), [5](docs/en/02-srs.md#5-data-and-external-systems), [6](docs/en/02-srs.md#6-user-interface-requirements) |
-| **Testing** | RTM, UAT plan, and 17 test cases | [SRS Appendix A](docs/en/02-srs.md#appendix-a-requirements-traceability-matrix-rtm) · [04](docs/en/04-uat-test-cases.md) |
+| **Testing** | RTM, UAT plan, and 18 test cases | [SRS Appendix A](docs/en/02-srs.md#appendix-a-requirements-traceability-matrix-rtm) · [04](docs/en/04-uat-test-cases.md) |
 | **Measurement** | 5 KPIs with formulas and data sources | [Case Study 5.3](docs/en/01-case-study.md#53-kpis-and-measurement) |
 
 ## 9. Scope and Limitations
@@ -106,7 +106,7 @@ The project covers business analysis and solution specification. System developm
 **Limitations**
 
 - **Stakeholders not interviewed:** The requirements come from desk research on two expense management products, so the description of the current process is an initial understanding.
-- **System not built and UAT not executed:** The 17 test cases are at the design stage, so there are no actual test results.
+- **System not built and UAT not executed:** The 18 test cases are at the design stage, so there are no actual test results.
 - **No delegation of approval:** When an approver is absent, the System Administrator has to update the approver, and the employee then resubmits the claim.
 - **No KPI baseline or targets:** The current process has to be measured before go-live.
 

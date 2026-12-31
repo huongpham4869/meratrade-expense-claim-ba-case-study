@@ -65,7 +65,7 @@ Dự án dừng ở phân tích nghiệp vụ và đặc tả giải pháp, chư
 |---|---|
 | Phân tích nghiệp vụ và đặc tả yêu cầu | Đã có bộ tài liệu; còn 9 điểm chờ stakeholder xác nhận |
 | Product backlog | 11 user story đã đưa lên Jira, chia 3 sprint; chưa phát triển |
-| UAT | Đã thiết kế 17 test case, chưa thực hiện |
+| UAT | Đã thiết kế 18 test case, chưa thực hiện |
 | Phát triển hệ thống | Chưa thực hiện |
 
 ## 7. Công cụ sử dụng
@@ -86,7 +86,7 @@ Dự án dừng ở phân tích nghiệp vụ và đặc tả giải pháp, chư
 | [**01 – Case Study**](docs/vi/01-case-study.md) | Bối cảnh, problem statement, stakeholder, persona, quy trình As-Is và To-Be, so sánh phương án, risk, KPI và bài học |
 | [**02 – Đặc tả yêu cầu phần mềm (SRS)**](docs/vi/02-srs.md) | Business requirement, use case, business rule, functional và non-functional requirement, vòng đời claim, ERD, data dictionary, wireframe, RTM và các điểm cần xác nhận |
 | [**03 – User Story và Acceptance Criteria**](docs/vi/03-user-stories.md) | Product backlog, kế hoạch sprint, 11 user story với acceptance criteria theo Given/When/Then, ảnh chụp Jira |
-| [**04 – UAT**](docs/vi/04-uat-test-cases.md) ([bản Excel](docs/vi/04-uat-test-cases.xlsx)) | Kế hoạch UAT, 17 test case với điều kiện trước, các bước và kết quả mong đợi, dữ liệu test |
+| [**04 – UAT**](docs/vi/04-uat-test-cases.md) ([bản Excel](docs/vi/04-uat-test-cases.xlsx)) | Kế hoạch UAT, 18 test case với điều kiện trước, các bước và kết quả mong đợi, dữ liệu test |
 
 ### Đọc theo từng bước
 
@@ -96,7 +96,7 @@ Dự án dừng ở phân tích nghiệp vụ và đặc tả giải pháp, chư
 | **Phân tích** | 8 nhóm stakeholder, 3 persona, so sánh 3 phương án giải pháp | [Case Study mục 2.2](docs/vi/01-case-study.md#22-stakeholder), [2.3](docs/vi/01-case-study.md#23-persona-và-pain-point), [4.1](docs/vi/01-case-study.md#41-phương-án) |
 | **Yêu cầu** | 5 business requirement, 8 business rule, 13 functional requirement, 6 non-functional requirement, 11 user story với 39 acceptance criteria | [SRS mục 2.1](docs/vi/02-srs.md#21-bối-cảnh-mục-tiêu-và-business-requirement), [3](docs/vi/02-srs.md#3-business-rule), [4](docs/vi/02-srs.md#4-functional-requirement), [7](docs/vi/02-srs.md#7-non-functional-requirement) · [03](docs/vi/03-user-stories.md) |
 | **Thiết kế giải pháp** | Quy trình To-Be, use case, vòng đời claim, ERD, 5 wireframe, cấu trúc file CSV | [SRS mục 2.2](docs/vi/02-srs.md#22-quy-trình-to-be), [2.3](docs/vi/02-srs.md#23-use-case), [4.2](docs/vi/02-srs.md#42-vòng-đời-claim), [5](docs/vi/02-srs.md#5-dữ-liệu-và-hệ-thống-ngoài), [6](docs/vi/02-srs.md#6-yêu-cầu-giao-diện-người-dùng) |
-| **Kiểm thử** | RTM, kế hoạch UAT và 17 test case | [SRS Phụ lục A](docs/vi/02-srs.md#phụ-lục-a-requirement-traceability-matrix-rtm) · [04](docs/vi/04-uat-test-cases.md) |
+| **Kiểm thử** | RTM, kế hoạch UAT và 18 test case | [SRS Phụ lục A](docs/vi/02-srs.md#phụ-lục-a-requirement-traceability-matrix-rtm) · [04](docs/vi/04-uat-test-cases.md) |
 | **Đo kết quả** | 5 KPI với cách tính và nguồn số liệu | [Case Study mục 5.3](docs/vi/01-case-study.md#53-kpi-và-cách-đo) |
 
 ## 9. Phạm vi và giới hạn
@@ -106,7 +106,7 @@ Dự án dừng ở phân tích nghiệp vụ và đặc tả giải pháp, chư
 **Giới hạn**
 
 - **Chưa phỏng vấn stakeholder:** requirement được xây từ desk research về hai phần mềm quản lý chi phí, nên phần quy trình hiện tại là hiểu biết ban đầu.
-- **Chưa triển khai hệ thống và chưa thực hiện UAT:** 17 test case mới dừng ở mức thiết kế, không có kết quả kiểm thử thực tế.
+- **Chưa triển khai hệ thống và chưa thực hiện UAT:** 18 test case mới dừng ở mức thiết kế, không có kết quả kiểm thử thực tế.
 - **Chưa có ủy quyền duyệt:** khi người duyệt vắng mặt, System Administrator phải cập nhật người thay, sau đó nhân viên nộp lại claim.
 - **Chưa có baseline và target cho KPI:** cần đo quy trình hiện tại trước go-live.
 

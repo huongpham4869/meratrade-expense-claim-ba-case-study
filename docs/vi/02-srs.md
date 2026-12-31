@@ -370,7 +370,7 @@ Mỗi functional requirement nối với business requirement (BRQ), business ru
 | BRQ-02 | FR-04 | Giao người duyệt | BR-03, BR-04 | US-03 | Claim form, Approvals | TC-01, TC-02, TC-03, TC-10, TC-14, TC-17 |
 | BRQ-02 | FR-05 | Duyệt, trả về, từ chối | BR-04, BR-05 | US-04 | Approvals | TC-01, TC-02, TC-03, TC-05, TC-06, TC-08, TC-14 |
 | BRQ-01 | FR-06 | Rút lại, sửa, nộp lại, hủy | BR-05 | US-05 | My Claims, Claim form | TC-08, TC-09 |
-| BRQ-03 | FR-07 | Finance kiểm tra claim | BR-04, BR-05, BR-06 | US-07 | Finance review | TC-01, TC-06, TC-07, TC-15 |
+| BRQ-03 | FR-07 | Finance kiểm tra claim | BR-04, BR-05, BR-06 | US-07 | Finance review | TC-01, TC-06, TC-07, TC-15, TC-18 |
 | BRQ-04 | FR-08 | Xuất file CSV | BR-07 | US-08 | Export & payment | TC-01, TC-11, TC-12 |
 | BRQ-03, BRQ-04 | FR-09 | Ghi kết quả import | BR-07 | US-08 | Export & payment | TC-01, TC-12 |
 | BRQ-03 | FR-10 | Ghi nhận thanh toán | BR-04, BR-08 | US-09 | Export & payment | TC-01, TC-12, TC-13, TC-15 |
